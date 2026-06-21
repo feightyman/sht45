@@ -1,0 +1,48 @@
+# STM32CubeMX / project metadata
+# Keep .ioc, .mxproject, and .uvprojx files under version control.
+
+# Keil MDK build outputs
+MDK-ARM/sht45/
+MDK-ARM/**/Objects/
+MDK-ARM/**/Listings/
+*.o
+*.obj
+*.d
+*.crf
+*.dep
+*.lst
+*.map
+*.htm
+*.lnp
+*.axf
+*.elf
+*.hex
+*.bin
+
+# Keil user/session files
+*.uvguix.*
+*.uvgui.*
+*.uvopt
+*.uvoptx
+*.scvd
+JLinkLog.txt
+
+# Embedded skill local state and logs
+.embeddedskills/
+.agents/_ADtoKeil-src/
+
+# Python cache from local tooling
+__pycache__/
+*.py[cod]
+
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generic temporary files
+*.bak
+*.orig
+*.tmp
+*.log
