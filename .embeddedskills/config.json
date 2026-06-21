@@ -1,0 +1,7 @@
+{
+  "keil": {
+    "project": "MDK-ARM/sht45.uvprojx",
+    "target": "sht45",
+    "log_dir": ".embeddedskills/build"
+  }
+}

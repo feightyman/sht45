@@ -1,0 +1,24 @@
+{
+  "last_build": {
+    "provider": "keil",
+    "action": "build",
+    "project": "MDK-ARM/sht45.uvprojx",
+    "target": "sht45",
+    "log_dir": ".embeddedskills/build",
+    "artifacts": {
+      "axf_file": "MDK-ARM/sht45/sht45.axf",
+      "hex_file": "MDK-ARM/sht45/sht45.hex",
+      "flash_file": "MDK-ARM/sht45/sht45.hex",
+      "debug_file": "MDK-ARM/sht45/sht45.axf",
+      "output_dir": "MDK-ARM/sht45",
+      "log_file": ".embeddedskills/build/sht45-sht45-build.log"
+    },
+    "axf_file": "MDK-ARM/sht45/sht45.axf",
+    "hex_file": "MDK-ARM/sht45/sht45.hex",
+    "flash_file": "MDK-ARM/sht45/sht45.hex",
+    "debug_file": "MDK-ARM/sht45/sht45.axf",
+    "output_dir": "MDK-ARM/sht45",
+    "log_file": ".embeddedskills/build/sht45-sht45-build.log",
+    "timestamp": "2026-06-21T19:31:27+08:00"
+  }
+}

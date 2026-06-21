@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"sht45\startup_stm32f103xb.o"
+"sht45\main.o"
+"sht45\gpio.o"
+"sht45\i2c.o"
+"sht45\spi.o"
+"sht45\stm32f1xx_it.o"
+"sht45\stm32f1xx_hal_msp.o"
+"sht45\stm32f1xx_hal_gpio_ex.o"
+"sht45\stm32f1xx_hal_i2c.o"
+"sht45\stm32f1xx_hal.o"
+"sht45\stm32f1xx_hal_rcc.o"
+"sht45\stm32f1xx_hal_rcc_ex.o"
+"sht45\stm32f1xx_hal_gpio.o"
+"sht45\stm32f1xx_hal_dma.o"
+"sht45\stm32f1xx_hal_cortex.o"
+"sht45\stm32f1xx_hal_pwr.o"
+"sht45\stm32f1xx_hal_flash.o"
+"sht45\stm32f1xx_hal_flash_ex.o"
+"sht45\stm32f1xx_hal_exti.o"
+"sht45\stm32f1xx_hal_spi.o"
+"sht45\system_stm32f1xx.o"
+--strict --scatter "sht45\sht45.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "sht45.map" -o sht45\sht45.axf
